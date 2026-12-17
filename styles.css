@@ -4,7 +4,8 @@ h1 {
 }
 
 p {
-  font-family: "Helvetica"; sans-serif
+  font-family: "Helvetica", 
+    sans-serif;
 }
 body {
   background-color: yellow;
